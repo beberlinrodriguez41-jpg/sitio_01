@@ -1,0 +1,234 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#f3e5d8;
+    color:#3e2723;
+}
+
+
+.header{
+    background:#3e2723;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 40px;
+    position: sticky;
+    top: 0;
+    z-index:1000;
+    box-shadow:0 4px 10px rgba(0,0,0,0.3);
+}
+
+.header h1{
+    font-weight:600;
+    letter-spacing:2px;
+}
+
+.header ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+.header a{
+    color:white;
+    text-decoration:none;
+    font-weight:500;
+    transition:0.3s;
+}
+
+.header a:hover{
+    color:#d7a86e;
+}
+
+
+.hero{
+    background:linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('../img/cafe-bg.jpg');
+    background-size:cover;
+    background-position:center;
+    text-align:center;
+    padding:100px 20px;
+    color:white;
+}
+
+.hero h2{
+    font-size:48px;
+    margin-bottom:10px;
+}
+
+.hero p{
+    font-size:22px;
+    margin-bottom:20px;
+}
+
+.btn{
+    background:#3e2723;
+    color:white;
+    padding:12px 25px;
+    border-radius:30px;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#a97442;
+}
+
+
+
+
+
+h2{
+    text-align:center;
+    margin-top:40px;
+    font-size:36px;
+}
+
+/* GRID MENU */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+    gap:25px;
+    padding:40px;
+}
+
+
+
+
+
+
+.card{
+    background:white;
+    padding:15px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 8px 15px rgba(0,0,0,0.15);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px) scale(1.03);
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    border-radius:10px;
+    margin-bottom:10px;
+}
+
+.card h3{
+    margin:10px 0;
+}
+
+
+
+
+
+
+.grid-2{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+    padding:40px;
+    align-items:center;
+}
+
+.grid-2 img{
+    width:100%;
+    border-radius:15px;
+    box-shadow:0 5px 10px rgba(0,0,0,0.2);
+}
+
+.grid-2 p{
+    font-size:18px;
+    line-height:1.7;
+}
+
+
+
+
+
+
+
+.contacto{
+    text-align:center;
+    padding:50px 20px;
+}
+
+form{
+    display:grid;
+    gap:15px;
+    max-width:450px;
+    margin:auto;
+}
+
+input, textarea{
+    padding:12px;
+    border-radius:8px;
+    border:none;
+    outline:none;
+}
+
+input:focus, textarea:focus{
+    box-shadow:0 0 5px #a97442;
+}
+
+form button{
+    padding:12px;
+    border:none;
+    border-radius:20px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+form button[type="submit"]{
+    background:#3e2723;
+    color:white;
+}
+
+form button[type="reset"]{
+    background:#a97442;
+    color:white;
+}
+
+form button:hover{
+    transform:scale(1.05);
+}
+
+
+
+
+
+
+
+footer{
+    background:#3e2723;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+
+
+
+
+
+
+@media(max-width:768px){
+    .grid-2{
+        grid-template-columns:1fr;
+    }
+
+    .hero h2{
+        font-size:32px;
+    }
+}
